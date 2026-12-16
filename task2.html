@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ru" data-theme="dark">
+<html data-theme="dark" lang="ru">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
@@ -11,8 +11,8 @@
 <script defer="" src="assets/js/common.js?v=dark1"></script>
 <script defer="" src="assets/js/materials.js"></script>
 <script defer="" src="assets/js/demos.js?v=4.1"></script>
-<link href="assets/css/ai-lab.css?v=1" rel="stylesheet"/><script defer="" src="assets/js/ai-lab.js?v=1"></script><link href="assets/css/final-hybrid.css?v=1" rel="stylesheet"/><script defer="" src="assets/js/final-hybrid.js?v=1"></script><link href="assets/css/holographic-motifs.css?v=2" rel="stylesheet"/><link rel="stylesheet" href="assets/css/back-to-top.css?v=1"/><script defer src="assets/js/back-to-top.js?v=1"></script></head>
-<body class="lab-task lab-2"><div class="holo-background" aria-hidden="true"></div>
+<link href="assets/css/ai-lab.css?v=1" rel="stylesheet"/><script defer="" src="assets/js/ai-lab.js?v=1"></script><link href="assets/css/final-hybrid.css?v=1" rel="stylesheet"/><script defer="" src="assets/js/final-hybrid.js?v=1"></script><link href="assets/css/holographic-motifs.css?v=2" rel="stylesheet"/><link href="assets/css/back-to-top.css?v=1" rel="stylesheet"/><script defer="" src="assets/js/back-to-top.js?v=1"></script></head>
+<body class="lab-task lab-2"><div aria-hidden="true" class="holo-background"></div>
 <a class="skip" href="#main">К содержанию</a>
 <header>
 <div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a></div>
@@ -42,17 +42,17 @@
 <section class="report" id="case-section-0">
 <h2>Отчёт о выполнении задания</h2>
 <p class="muted">Веб-версия отчёта о разработке AFi с DeepSeek. Описано состояние проекта на момент сдачи второго задания.</p>
-<details><summary>Цель и планирование</summary><p>Создать мобильное приложение для учёта доходов и расходов малого бизнеса и личных финансов. Работа началась с README, требований, выбора стека и поэтапного плана по золотым правилам.</p></details>
-<details><summary>Технологический стек</summary><p>C#, .NET MAUI, .NET 10, SQLite, MVVM. После проверки совместимости в ходе разработки выполнен переход с первоначально предложенного .NET 8 на .NET 10.</p></details>
-<details><summary>Этапы реализации</summary><ol><li>Ввод операций, категории и локальное сохранение.</li><li>Баланс, редактирование, удаление, фильтры и история.</li><li>Статистика, диаграммы и темы оформления.</li><li>Регулярные платежи и локальные напоминания.</li><li>Прогноз бюджета на основе трёх полных месяцев.</li></ol></details>
-<details><summary>Результат и тестирование</summary><p>По итогам отчёта реализованы семь экранов, пять тем, позиции чека, фотографии, напоминания и прогноз. Приложение собрано и протестировано на реальном Android-устройстве. История работы зафиксирована в Git.</p></details>
-</section>
+
+
+
+
+<details><summary>Цель и начало работы</summary><p>Разработать мобильное приложение для учёта финансовых расходов малого бизнеса и для личного пользования. Работа с DeepSeek началась с передачи описания темы, файла с 12 золотыми правилами, пожеланий к общению и ожидаемому результату. Модель предложила план, оценку сложности и варианты технологического стека. Перед выбором платформы и стека были уточнены три вопроса; отдельно обсуждалась работа с Git.</p></details><details><summary>Vibe PMing и спецификация</summary><p>Следующим шагом стало составление README с описанием и основной структурой проекта. Итоговый вариант получен после двух правок и трёх уточнений-пожеланий. README стал артефактом планирования, доступным в репозитории. Во второй сессии план работы был уточнён, а в README зафиксирован переход с .NET 8 на .NET 10. В репозиторий также добавлены материалы отчёта и файл с правилами.</p></details><details><summary>Подготовка среды и первый запуск</summary><p>После установки зависимостей и проверки настройки среды была согласована структура проекта. Собрано стандартное приложение-заглушка .NET MAUI, которое успешно открылось на телефоне. При сборке возникли две ошибки; согласно исходному отчёту, обе устранены после одного запроса к модели и установки дополнительных пакетов.</p></details><details><summary>Этап 1 — первый MVP</summary><p>Первый MVP позволял вводить финансовые операции. Форма при запуске была пустой; сумма проверялась на наличие значения и положительность. Реализованы выбор основных категорий и переключение между доходом и расходом. Добавленные карточки сохранялись после закрытия приложения и вновь отображались при повторном открытии.</p></details><details><summary>Этап 2 — уточнение требований</summary><p>После выполнения второго шага часть функциональных решений была переосмыслена совместно с моделью. Новые требования были согласованы и отражены в коммите «docs: update specification for stage 2.6 and 3». Этот этап иллюстрирует итеративный подход: требования корректировались по результатам реализации, а изменения фиксировались в Git.</p></details><details><summary>Результат и проверка</summary><p>По итогам задания с помощью DeepSeek реализовано приложение учёта финансовых расходов. Исходный отчёт подтверждает запуск на телефоне, проверку валидации суммы, выбора категорий, переключения типа операции и сохранения карточек между запусками. Работа строилась на 12 золотых правилах. Количественные показатели качества и результаты формального автоматизированного тестирования в текстовой части исходного отчёта не приведены.</p></details></section>
 <section class="note" id="case-section-1"><h2>Реальные скриншоты AFi</h2><p>Скриншоты из документации проекта. Они отражают разные этапы разработки.</p><div class="media-grid real-screens"><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/58-afi-main-dark.png" rel="noopener" target="_blank"><img alt="Главный экран — тёмная тема" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/58-afi-main-dark.png"/></a><figcaption>Главный экран — тёмная тема</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/57-afi-main-light.png" rel="noopener" target="_blank"><img alt="Главный экран — светлая тема" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/57-afi-main-light.png"/></a><figcaption>Главный экран — светлая тема</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/66-afi-stats-dark.png" rel="noopener" target="_blank"><img alt="Статистика расходов" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/66-afi-stats-dark.png"/></a><figcaption>Статистика расходов</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/86-afi-forecast-screen.png" rel="noopener" target="_blank"><img alt="Прогноз бюджета" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/86-afi-forecast-screen.png"/></a><figcaption>Прогноз бюджета</figcaption></figure></div><p><a class="external" href="https://github.com/Yeager07/AFi/tree/main/docs/screenshots">Все оригинальные скриншоты на GitHub ↗</a></p></section>
 <section class="note" id="case-section-2">
 <h2>Материалы проекта</h2>
 <p>Исходный код и документация доступны в репозитории AFi.</p>
 <a class="external" href="https://github.com/Yeager07/AFi">Открыть GitHub ↗</a>
-</section>
+<p><a class="material-link" download="" href="assets/reports/task2-public.pdf">Скачать публичный отчёт AFi (PDF, 2 страницы) ↓</a></p><p class="muted">Сокращённая публичная версия без личной переписки и скриншотов локальной среды.</p></section>
 <section class="note" data-local-only="" hidden="">
 <h2>Оригинальные материалы · локальный просмотр</h2>
 <p>Исходные файлы доступны только при локальном запуске. Они не включаются в публичную версию до проверки конфиденциальности.</p>
@@ -61,5 +61,5 @@
 <div class="pager"><a href="task1.html">← Предыдущее задание</a><a href="task3.html">Следующее задание →</a></div>
 </main>
 <footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
-<button id="back-to-top" type="button" aria-label="Вернуться наверх" title="Наверх" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button></body>
+<button aria-label="Вернуться наверх" hidden="" id="back-to-top" title="Наверх" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"></path></svg></button></body>
 </html>
