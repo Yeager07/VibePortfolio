@@ -1,69 +1,62 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <title>SFi — VibePortfolio</title>
-  <link rel="stylesheet" href="assets/css/styles.css?v=5.4">
-  <link rel="stylesheet" href="assets/css/demos.css?v=4.1">
-  <script src="assets/js/common.js" defer></script>
-  <script src="assets/js/materials.js" defer></script>
-  <script src="assets/js/demos.js?v=4.1" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">К содержанию</a>
-  <header>
-    <div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a><button id="theme" type="button" aria-label="Переключить тему">☀</button></div>
-    <nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="task1.html">Задание 1</a><a href="task2.html">Задание 2</a><a href="task3.html">Задание 3</a><a href="task4.html" aria-current="page">Задание 4</a><a href="task5.html">Задание 5</a></nav>
-  </header>
-
-  <main id="main">
-    <a class="back" href="index.html">← Все задания</a>
-
-    <section class="hero taskhero">
-      <div class="eyebrow">ЗАДАНИЕ 04 / ПРИЛОЖЕНИЯ</div>
-      <h1>SFi<span class="accent">.</span></h1>
-      <p class="lead">Шагомер, виртуальные прогулки и публикация в RuStore.</p>
-      <a class="external" href="https://www.rustore.ru/catalog/app/com.example.step_counter_app">SFi в RuStore ↗</a>
-    </section>
-
-    <section class="report">
-      <h2>Отчёт о выполнении задания</h2>
-      <p class="muted">Веб-отчёт составлен по подтверждённым результатам разработки SFi; отдельный исходный отчёт не предоставлен.</p>
-      <details><summary>Цель и стек</summary><p>Разработать Android-приложение шагомера и опубликовать его в RuStore. Использованы Flutter и Dart.</p></details>
-      <details><summary>Основные функции</summary><p>Учёт шагов, расчёт расстояния, калорий и скорости; статистика по периодам; профиль пользователя; смена темы; виртуальные прогулки и маршруты; награды и уведомления. Реализовано создание пользовательских маршрутов.</p></details>
-      <details><summary>Тестирование</summary><p>Работа шагомера и прогулок проверялась на телефоне. Проверены сохранение и удаление прогулок, фоновая работа, статистика и уведомления.</p></details>
-      <details><summary>Публикация</summary><p>После корректировки оформления и подготовки релизной сборки приложение прошло модерацию RuStore.</p></details>
-    </section>
-
-    <section class="note"><h2>Скриншоты SFi</h2><p>Оригинальные изображения карточки приложения в RuStore. Нажмите на изображение, чтобы открыть его в полном размере.</p><div class="media-grid real-screens sfi-screens"><figure><a href="assets/media/sfi/01.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/01.webp" alt="Дневная цель и активность"></a><figcaption>Дневная цель и активность</figcaption></figure><figure><a href="assets/media/sfi/02.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/02.webp" alt="Статистика за разные периоды"></a><figcaption>Статистика за разные периоды</figcaption></figure><figure><a href="assets/media/sfi/03.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/03.webp" alt="Награды и личные рекорды"></a><figcaption>Награды и личные рекорды</figcaption></figure><figure><a href="assets/media/sfi/04.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/04.webp" alt="GPS-прогулки"></a><figcaption>GPS-прогулки</figcaption></figure><figure><a href="assets/media/sfi/05.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/05.webp" alt="Виртуальные путешествия"></a><figcaption>Виртуальные путешествия</figcaption></figure><figure><a href="assets/media/sfi/06.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/06.webp" alt="Конструктор маршрутов"></a><figcaption>Конструктор маршрутов</figcaption></figure><figure><a href="assets/media/sfi/07.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/07.webp" alt="SFi Quest"></a><figcaption>SFi Quest</figcaption></figure><figure><a href="assets/media/sfi/08.webp" target="_blank" rel="noopener"><img loading="lazy" src="assets/media/sfi/08.webp" alt="Пять тем оформления"></a><figcaption>Пять тем оформления</figcaption></figure></div><p><a class="external" href="https://www.rustore.ru/catalog/app/com.example.step_counter_app" target="_blank" rel="noopener">Карточка приложения в RuStore ↗</a></p></section>
-
-    <section class="note">
-      <h2>Опубликованное приложение</h2>
-      <a class="external" href="https://www.rustore.ru/catalog/app/com.example.step_counter_app">Открыть SFi в RuStore ↗</a>
-    </section>
-
-    <section class="note demo">
-      <h2>SFi · калькулятор прогулки</h2>
-      <p>Учебная оценка, не использует датчики телефона. Расстояние рассчитывается по введённой длине шага; калории — приближённо (0,5 ккал/кг/км).</p>
-      <div class="demo-controls">
-        <label>Шаги <input id="steps" type="number" min="0" max="100000" value="4500"></label>
-        <label>Длина шага, см <input id="stride" type="number" min="20" max="150" value="75"></label>
-        <label>Масса, кг <input id="weight" type="number" min="20" max="300" value="70"></label>
-        <label>Время, мин <input id="minutes" type="number" min="1" max="1440" value="40"></label>
-        <label>Цель, шагов <input id="goal" type="number" min="1" max="100000" value="10000"></label>
-        <button id="walk-add">+ 500 шагов</button>
-        <button id="walk-reset">Сбросить</button>
-      </div>
-      <div id="walk-totals" class="demo-grid" role="status"></div>
-      <progress id="walk-progress" max="100" value="45"></progress>
-      <p id="walk-caption"></p>
-    </section>
-
-    <div class="pager"><a href="task3.html">← Предыдущее задание</a><a href="task5.html">Следующее задание →</a></div>
-  </main>
-
-  <footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="dark light" name="color-scheme"/>
+<title>SFi — VibePortfolio</title>
+<link href="assets/css/styles.css?v=5.4" rel="stylesheet"/>
+<link href="assets/css/demos.css?v=4.1" rel="stylesheet"/>
+<script defer="" src="assets/js/common.js"></script>
+<script defer="" src="assets/js/materials.js"></script>
+<script defer="" src="assets/js/demos.js?v=4.1"></script>
+<link href="assets/css/futuristic.css?v=1" rel="stylesheet"/><script defer="True" src="assets/js/futuristic.js?v=1"></script></head>
+<body class="futuristic case-page" data-case="4">
+<a class="skip" href="#main">К содержанию</a>
+<header><div aria-hidden="true" class="reading-progress"></div>
+<div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a><button aria-label="Переключить тему" id="theme" type="button">☀</button></div>
+<nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="task1.html">Задание 1</a><a href="task2.html">Задание 2</a><a href="task3.html">Задание 3</a><a aria-current="page" href="task4.html">Задание 4</a><a href="task5.html">Задание 5</a></nav>
+</header>
+<main id="main">
+<a class="back" href="index.html">← Все задания</a>
+<div class="hero-shell"><section class="hero taskhero">
+<div class="eyebrow">ЗАДАНИЕ 04 / MOBILE</div>
+<h1>SFi<span class="accent">.</span></h1>
+<p class="lead">Шагомер, виртуальные прогулки и публикация в RuStore.</p>
+<a class="external" href="https://www.rustore.ru/catalog/app/com.example.step_counter_app">SFi в RuStore ↗</a>
+<div class="case-meta"><span class="mono">Flutter · Dart · RuStore</span><span class="case-dot">Учебный проект</span></div></section><div aria-hidden="true" class="case-identity"><span class="mono">PROJECT /</span><strong>04</strong><span class="mono">MOBILE</span></div></div><div aria-label="Разделы проекта" class="case-jumps"><a href="#case-section-1">Отчёт</a><a href="#case-section-2">Скриншоты SFi</a><a href="#case-section-3">Опубликованное приложение</a><a href="#case-section-4">Демонстрация</a></div>
+<section class="report" id="case-section-1">
+<h2>Отчёт о выполнении задания</h2>
+<p class="muted">Веб-отчёт составлен по подтверждённым результатам разработки SFi; отдельный исходный отчёт не предоставлен.</p>
+<details><summary>Цель и стек</summary><p>Разработать Android-приложение шагомера и опубликовать его в RuStore. Использованы Flutter и Dart.</p></details>
+<details><summary>Основные функции</summary><p>Учёт шагов, расчёт расстояния, калорий и скорости; статистика по периодам; профиль пользователя; смена темы; виртуальные прогулки и маршруты; награды и уведомления. Реализовано создание пользовательских маршрутов.</p></details>
+<details><summary>Тестирование</summary><p>Работа шагомера и прогулок проверялась на телефоне. Проверены сохранение и удаление прогулок, фоновая работа, статистика и уведомления.</p></details>
+<details><summary>Публикация</summary><p>После корректировки оформления и подготовки релизной сборки приложение прошло модерацию RuStore.</p></details>
+</section>
+<section class="note" id="case-section-2"><h2>Скриншоты SFi</h2><p>Оригинальные изображения карточки приложения в RuStore. Нажмите на изображение, чтобы открыть его в полном размере.</p><div class="media-grid real-screens sfi-screens"><figure><a href="assets/media/sfi/01.webp" rel="noopener" target="_blank"><img alt="Дневная цель и активность" loading="lazy" src="assets/media/sfi/01.webp"/></a><figcaption>Дневная цель и активность</figcaption></figure><figure><a href="assets/media/sfi/02.webp" rel="noopener" target="_blank"><img alt="Статистика за разные периоды" loading="lazy" src="assets/media/sfi/02.webp"/></a><figcaption>Статистика за разные периоды</figcaption></figure><figure><a href="assets/media/sfi/03.webp" rel="noopener" target="_blank"><img alt="Награды и личные рекорды" loading="lazy" src="assets/media/sfi/03.webp"/></a><figcaption>Награды и личные рекорды</figcaption></figure><figure><a href="assets/media/sfi/04.webp" rel="noopener" target="_blank"><img alt="GPS-прогулки" loading="lazy" src="assets/media/sfi/04.webp"/></a><figcaption>GPS-прогулки</figcaption></figure><figure><a href="assets/media/sfi/05.webp" rel="noopener" target="_blank"><img alt="Виртуальные путешествия" loading="lazy" src="assets/media/sfi/05.webp"/></a><figcaption>Виртуальные путешествия</figcaption></figure><figure><a href="assets/media/sfi/06.webp" rel="noopener" target="_blank"><img alt="Конструктор маршрутов" loading="lazy" src="assets/media/sfi/06.webp"/></a><figcaption>Конструктор маршрутов</figcaption></figure><figure><a href="assets/media/sfi/07.webp" rel="noopener" target="_blank"><img alt="SFi Quest" loading="lazy" src="assets/media/sfi/07.webp"/></a><figcaption>SFi Quest</figcaption></figure><figure><a href="assets/media/sfi/08.webp" rel="noopener" target="_blank"><img alt="Пять тем оформления" loading="lazy" src="assets/media/sfi/08.webp"/></a><figcaption>Пять тем оформления</figcaption></figure></div><p><a class="external" href="https://www.rustore.ru/catalog/app/com.example.step_counter_app" rel="noopener" target="_blank">Карточка приложения в RuStore ↗</a></p></section>
+<section class="note" id="case-section-3">
+<h2>Опубликованное приложение</h2>
+<a class="external" href="https://www.rustore.ru/catalog/app/com.example.step_counter_app">Открыть SFi в RuStore ↗</a>
+</section>
+<section class="note demo" id="case-section-4">
+<h2>SFi · калькулятор прогулки</h2>
+<p>Учебная оценка, не использует датчики телефона. Расстояние рассчитывается по введённой длине шага; калории — приближённо (0,5 ккал/кг/км).</p>
+<div class="demo-controls">
+<label>Шаги <input id="steps" max="100000" min="0" type="number" value="4500"/></label>
+<label>Длина шага, см <input id="stride" max="150" min="20" type="number" value="75"/></label>
+<label>Масса, кг <input id="weight" max="300" min="20" type="number" value="70"/></label>
+<label>Время, мин <input id="minutes" max="1440" min="1" type="number" value="40"/></label>
+<label>Цель, шагов <input id="goal" max="100000" min="1" type="number" value="10000"/></label>
+<button id="walk-add">+ 500 шагов</button>
+<button id="walk-reset">Сбросить</button>
+</div>
+<div class="demo-grid" id="walk-totals" role="status"></div>
+<progress id="walk-progress" max="100" value="45"></progress>
+<p id="walk-caption"></p>
+</section>
+<div class="pager"><a href="task3.html">← Предыдущее задание</a><a href="task5.html">Следующее задание →</a></div>
+</main>
+<footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
 </body>
 </html>

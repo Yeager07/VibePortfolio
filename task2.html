@@ -1,73 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <title>AFi — VibePortfolio</title>
-  <link rel="stylesheet" href="assets/css/styles.css?v=5.4">
-  <link rel="stylesheet" href="assets/css/demos.css?v=4.1">
-  <script src="assets/js/common.js" defer></script>
-  <script src="assets/js/materials.js" defer></script>
-  <script src="assets/js/demos.js?v=4.1" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">К содержанию</a>
-  <header>
-    <div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a><button id="theme" type="button" aria-label="Переключить тему">☀</button></div>
-    <nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="task1.html">Задание 1</a><a href="task2.html" aria-current="page">Задание 2</a><a href="task3.html">Задание 3</a><a href="task4.html">Задание 4</a><a href="task5.html">Задание 5</a></nav>
-  </header>
-
-  <main id="main">
-    <a class="back" href="index.html">← Все задания</a>
-    <section class="hero taskhero">
-      <div class="eyebrow">ЗАДАНИЕ 02 / ПРИЛОЖЕНИЯ</div>
-      <h1>AFi<span class="accent">.</span></h1>
-      <p class="lead">Учёт доходов и расходов. От идеи до мобильного приложения.</p>
-      <a class="external" href="https://github.com/Yeager07/AFi">Репозиторий AFi ↗</a>
-    </section>
-
-    <section class="report">
-      <h2>Отчёт о выполнении задания</h2>
-      <p class="muted">Веб-версия отчёта о разработке AFi с DeepSeek. Описано состояние проекта на момент сдачи второго задания.</p>
-      <details><summary>Цель и планирование</summary><p>Создать мобильное приложение для учёта доходов и расходов малого бизнеса и личных финансов. Работа началась с README, требований, выбора стека и поэтапного плана по золотым правилам.</p></details>
-      <details><summary>Технологический стек</summary><p>C#, .NET MAUI, .NET 10, SQLite, MVVM. После проверки совместимости в ходе разработки выполнен переход с первоначально предложенного .NET 8 на .NET 10.</p></details>
-      <details><summary>Этапы реализации</summary><ol><li>Ввод операций, категории и локальное сохранение.</li><li>Баланс, редактирование, удаление, фильтры и история.</li><li>Статистика, диаграммы и темы оформления.</li><li>Регулярные платежи и локальные напоминания.</li><li>Прогноз бюджета на основе трёх полных месяцев.</li></ol></details>
-      <details><summary>Результат и тестирование</summary><p>По итогам отчёта реализованы семь экранов, пять тем, позиции чека, фотографии, напоминания и прогноз. Приложение собрано и протестировано на реальном Android-устройстве. История работы зафиксирована в Git.</p></details>
-    </section>
-
-    <section class="note"><h2>Реальные скриншоты AFi</h2><p>Скриншоты из документации проекта. Они отражают разные этапы разработки.</p><div class="media-grid real-screens"><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/58-afi-main-dark.png" target="_blank" rel="noopener"><img loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/58-afi-main-dark.png" alt="Главный экран — тёмная тема"></a><figcaption>Главный экран — тёмная тема</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/57-afi-main-light.png" target="_blank" rel="noopener"><img loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/57-afi-main-light.png" alt="Главный экран — светлая тема"></a><figcaption>Главный экран — светлая тема</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/66-afi-stats-dark.png" target="_blank" rel="noopener"><img loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/66-afi-stats-dark.png" alt="Статистика расходов"></a><figcaption>Статистика расходов</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/86-afi-forecast-screen.png" target="_blank" rel="noopener"><img loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/86-afi-forecast-screen.png" alt="Прогноз бюджета"></a><figcaption>Прогноз бюджета</figcaption></figure></div><p><a class="external" href="https://github.com/Yeager07/AFi/tree/main/docs/screenshots">Все оригинальные скриншоты на GitHub ↗</a></p></section>
-
-    <section class="note">
-      <h2>Материалы проекта</h2>
-      <p>Исходный код и документация доступны в репозитории AFi.</p>
-      <a class="external" href="https://github.com/Yeager07/AFi">Открыть GitHub ↗</a>
-    </section>
-
-    <section class="note" data-local-only hidden>
-      <h2>Оригинальные материалы · локальный просмотр</h2>
-      <p>Исходные файлы доступны только при локальном запуске. Они не включаются в публичную версию до проверки конфиденциальности.</p>
-      <a class="material-link" href="private/task2-report.docx" download>Полный отчёт (DOCX, 35 страниц) ↓</a>
-    </section>
-
-    <section class="note demo">
-      <h2>AFi · демонстрационный бюджет</h2>
-      <p>Учебная веб-версия, не связанная с мобильным приложением. Данные не отправляются на сервер.</p>
-      <form id="finance-form" class="demo-controls">
-        <label>Тип <select id="kind"><option value="income">Доход</option><option value="expense">Расход</option></select></label>
-        <label>Сумма, ₽ <input id="amount" type="number" min="0.01" max="100000000" step="0.01" required></label>
-        <label>Категория <input id="category" maxlength="60" required placeholder="Например, продукты"></label>
-        <button>Добавить</button>
-      </form>
-      <div class="demo-grid" id="finance-totals"></div>
-      <div class="demo-bars" id="finance-bars"></div>
-      <div id="transactions"></div>
-      <button id="finance-reset">Очистить операции</button>
-    </section>
-
-    <div class="pager"><a href="task1.html">← Предыдущее задание</a><a href="task3.html">Следующее задание →</a></div>
-  </main>
-
-  <footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="dark light" name="color-scheme"/>
+<title>AFi — VibePortfolio</title>
+<link href="assets/css/styles.css?v=5.4" rel="stylesheet"/>
+<link href="assets/css/demos.css?v=4.1" rel="stylesheet"/>
+<script defer="" src="assets/js/common.js"></script>
+<script defer="" src="assets/js/materials.js"></script>
+<script defer="" src="assets/js/demos.js?v=4.1"></script>
+<link href="assets/css/futuristic.css?v=1" rel="stylesheet"/><script defer="True" src="assets/js/futuristic.js?v=1"></script></head>
+<body class="futuristic case-page" data-case="2">
+<a class="skip" href="#main">К содержанию</a>
+<header><div aria-hidden="true" class="reading-progress"></div>
+<div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a><button aria-label="Переключить тему" id="theme" type="button">☀</button></div>
+<nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="task1.html">Задание 1</a><a aria-current="page" href="task2.html">Задание 2</a><a href="task3.html">Задание 3</a><a href="task4.html">Задание 4</a><a href="task5.html">Задание 5</a></nav>
+</header>
+<main id="main">
+<a class="back" href="index.html">← Все задания</a>
+<div class="hero-shell"><section class="hero taskhero">
+<div class="eyebrow">ЗАДАНИЕ 02 / FINTECH</div>
+<h1>AFi<span class="accent">.</span></h1>
+<p class="lead">Учёт доходов и расходов. От идеи до мобильного приложения.</p>
+<a class="external" href="https://github.com/Yeager07/AFi">Репозиторий AFi ↗</a>
+<div class="case-meta"><span class="mono">C# · .NET MAUI · SQLite</span><span class="case-dot">Учебный проект</span></div></section><div aria-hidden="true" class="case-identity"><span class="mono">PROJECT /</span><strong>02</strong><span class="mono">FINTECH</span></div></div><div aria-label="Разделы проекта" class="case-jumps"><a href="#case-section-1">Отчёт</a><a href="#case-section-2">Реальные скриншоты AFi</a><a href="#case-section-3">Материалы проекта</a><a href="#case-section-5">Демонстрация</a></div>
+<section class="report" id="case-section-1">
+<h2>Отчёт о выполнении задания</h2>
+<p class="muted">Веб-версия отчёта о разработке AFi с DeepSeek. Описано состояние проекта на момент сдачи второго задания.</p>
+<details><summary>Цель и планирование</summary><p>Создать мобильное приложение для учёта доходов и расходов малого бизнеса и личных финансов. Работа началась с README, требований, выбора стека и поэтапного плана по золотым правилам.</p></details>
+<details><summary>Технологический стек</summary><p>C#, .NET MAUI, .NET 10, SQLite, MVVM. После проверки совместимости в ходе разработки выполнен переход с первоначально предложенного .NET 8 на .NET 10.</p></details>
+<details><summary>Этапы реализации</summary><ol><li>Ввод операций, категории и локальное сохранение.</li><li>Баланс, редактирование, удаление, фильтры и история.</li><li>Статистика, диаграммы и темы оформления.</li><li>Регулярные платежи и локальные напоминания.</li><li>Прогноз бюджета на основе трёх полных месяцев.</li></ol></details>
+<details><summary>Результат и тестирование</summary><p>По итогам отчёта реализованы семь экранов, пять тем, позиции чека, фотографии, напоминания и прогноз. Приложение собрано и протестировано на реальном Android-устройстве. История работы зафиксирована в Git.</p></details>
+</section>
+<section class="note" id="case-section-2"><h2>Реальные скриншоты AFi</h2><p>Скриншоты из документации проекта. Они отражают разные этапы разработки.</p><div class="media-grid real-screens"><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/58-afi-main-dark.png" rel="noopener" target="_blank"><img alt="Главный экран — тёмная тема" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/58-afi-main-dark.png"/></a><figcaption>Главный экран — тёмная тема</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/57-afi-main-light.png" rel="noopener" target="_blank"><img alt="Главный экран — светлая тема" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/57-afi-main-light.png"/></a><figcaption>Главный экран — светлая тема</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/66-afi-stats-dark.png" rel="noopener" target="_blank"><img alt="Статистика расходов" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/66-afi-stats-dark.png"/></a><figcaption>Статистика расходов</figcaption></figure><figure><a href="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/86-afi-forecast-screen.png" rel="noopener" target="_blank"><img alt="Прогноз бюджета" loading="lazy" src="https://raw.githubusercontent.com/Yeager07/AFi/main/docs/screenshots/86-afi-forecast-screen.png"/></a><figcaption>Прогноз бюджета</figcaption></figure></div><p><a class="external" href="https://github.com/Yeager07/AFi/tree/main/docs/screenshots">Все оригинальные скриншоты на GitHub ↗</a></p></section>
+<section class="note" id="case-section-3">
+<h2>Материалы проекта</h2>
+<p>Исходный код и документация доступны в репозитории AFi.</p>
+<a class="external" href="https://github.com/Yeager07/AFi">Открыть GitHub ↗</a>
+</section>
+<section class="note" data-local-only="" hidden="">
+<h2>Оригинальные материалы · локальный просмотр</h2>
+<p>Исходные файлы доступны только при локальном запуске. Они не включаются в публичную версию до проверки конфиденциальности.</p>
+<a class="material-link" download="" href="private/task2-report.docx">Полный отчёт (DOCX, 35 страниц) ↓</a>
+</section>
+<section class="note demo" id="case-section-5">
+<h2>AFi · демонстрационный бюджет</h2>
+<p>Учебная веб-версия, не связанная с мобильным приложением. Данные не отправляются на сервер.</p>
+<form class="demo-controls" id="finance-form">
+<label>Тип <select id="kind"><option value="income">Доход</option><option value="expense">Расход</option></select></label>
+<label>Сумма, ₽ <input id="amount" max="100000000" min="0.01" required="" step="0.01" type="number"/></label>
+<label>Категория <input id="category" maxlength="60" placeholder="Например, продукты" required=""/></label>
+<button>Добавить</button>
+</form>
+<div class="demo-grid" id="finance-totals"></div>
+<div class="demo-bars" id="finance-bars"></div>
+<div id="transactions"></div>
+<button id="finance-reset">Очистить операции</button>
+</section>
+<div class="pager"><a href="task1.html">← Предыдущее задание</a><a href="task3.html">Следующее задание →</a></div>
+</main>
+<footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
 </body>
 </html>
