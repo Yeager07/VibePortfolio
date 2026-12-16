@@ -1,106 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <title>Первые шаги в вайб-кодинге — VibePortfolio</title>
-  <link rel="stylesheet" href="assets/css/styles.css?v=5.4">
-  <link rel="stylesheet" href="assets/css/demos.css?v=4.1">
-  <script src="assets/js/common.js" defer></script>
-  <script src="assets/js/materials.js" defer></script>
-  <script src="assets/js/demos.js?v=4.1" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">К содержанию</a>
-  <header>
-    <div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a><button id="theme" type="button" aria-label="Переключить тему">☀</button></div>
-    <nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="task1.html" aria-current="page">Задание 1</a><a href="task2.html">Задание 2</a><a href="task3.html">Задание 3</a><a href="task4.html">Задание 4</a><a href="task5.html">Задание 5</a></nav>
-  </header>
-
-  <main id="main">
-    <a class="back" href="index.html">← Все задания</a>
-
-    <section class="hero taskhero">
-      <div class="eyebrow">ЗАДАНИЕ 01 / ИССЛЕДОВАНИЯ</div>
-      <h1>Первые шаги в вайб-кодинге<span class="accent">.</span></h1>
-      <p class="lead">Три программы: обработка изображений, шашки и чат-бот о созвездиях.</p>
-    </section>
-
-    <section class="report">
-      <h2>Отчёт о выполнении задания</h2>
-      <p class="muted">Краткий веб-отчёт по трём оригинальным видеодемонстрациям. Точный стек и модели ИИ в этих записях не подтверждены.</p>
-      <details><summary>Цель</summary><p>Получить первый опыт разработки приложений с помощью ИИ и продемонстрировать работающие программы.</p></details>
-      <details><summary>Приложение для обработки изображений</summary><p>На записи показано графическое приложение с исходным и изменённым изображением. Демонстрируется наложение шума и сравнение результатов.</p></details>
-      <details><summary>Игра «Шашки»</summary><p>Видеозапись демонстрирует игровую доску, расстановку шашек и изменение игрового состояния в ходе партии.</p></details>
-      <details><summary>Чат-бот «Созвездия»</summary><p>На записи показано взаимодействие с информационным ботом, который возвращает текстовую информацию и изображения созвездий.</p></details>
-      <details><summary>Результат</summary><p>Подготовлены три работоспособные демонстрации. Они были представлены преподавателю в виде видеозаписей.</p></details>
-    </section>
-
-    <section class="note">
-      <h2>12 золотых правил вайб-кодинга</h2>
-      <p>Методические принципы, используемые в дальнейших проектах.</p>
-      <ol class="rules">
-        <li>Начинайте с vibe PMing</li><li>Держите технологический стек простым</li><li>Предоставьте ИИ правила и документацию</li><li>Попросите ИИ сначала не кодировать</li><li>Выбирайте простейший из предложенных вариантов</li><li>Разделяйте задачи на мелкие шаги</li><li>Используйте изображения для контекста</li><li>Тестируйте после каждого изменения</li><li>Не стесняйтесь отменять изменения</li><li>Используйте GitHub для контроля версий</li><li>Используйте голос для взаимодействия с ИИ</li><li>Просите ИИ объяснить код</li>
-      </ol>
-    </section>
-
-    <section class="note" data-local-only hidden>
-      <h2>Оригинальные материалы · локальный просмотр</h2>
-      <p>Исходные файлы доступны только при локальном запуске. Они не включаются в публичную версию до проверки конфиденциальности.</p>
-      <div class="media-grid media-stack media-narrow">
-        <article class="media-card"><h3>Обработка изображений</h3><video controls preload="none" playsinline aria-label="Обработка изображений"><source src="private/noise.mp4" type="video/mp4"></video></article>
-        <article class="media-card"><h3>Шашки</h3><video controls preload="none" playsinline aria-label="Шашки"><source src="private/checkers.mp4" type="video/mp4"></video></article>
-        <article class="media-card"><h3>Чат-бот «Созвездия»</h3><video controls preload="none" playsinline aria-label="Чат-бот «Созвездия»"><source src="private/constellations.mp4" type="video/mp4"></video></article>
-      </div>
-      <a class="material-link" href="private/golden-rules.docx" download>Золотые правила (DOCX) ↓</a>
-    </section>
-
-    <section class="note demo">
-      <h2>Интерактивные демонстрации</h2>
-
-      <h3>Обработка изображений</h3>
-      <div data-noise-demo>
-        <div class="demo-controls">
-          <label>Изображение <input type="file" accept="image/*" data-upload></label>
-          <label>Тип шума <select data-noise><option value="gauss">Гауссов</option><option value="salt">Соль и перец</option></select></label>
-          <label>Интенсивность <input type="range" min="0" max="100" value="35" data-strength><output data-strength-out>35%</output></label>
-          <button data-apply>Наложить шум</button>
-          <button data-clean>Сгладить (медиана)</button>
-          <button data-reset>Сбросить</button>
-          <button data-save>Скачать PNG</button>
-        </div>
-        <div class="demo-grid">
-          <figure><canvas data-original width="480" height="300"></canvas><figcaption>Оригинал</figcaption></figure>
-          <figure><canvas data-result width="480" height="300"></canvas><figcaption>Результат</figcaption></figure>
-        </div>
-        <p data-noise-status role="status" class="muted">Учебный пример. Можно загрузить своё изображение; обработка выполняется в браузере.</p>
-      </div>
-
-      <hr>
-
-      <h3>Шашки</h3>
-      <p>Локальная партия на двоих: простые шашки, взятие обязательно, дамки ходят на одну клетку (упрощённые правила).</p>
-      <div class="centered-block">
-        <div id="board" class="board" aria-label="Шашечная доска"></div>
-      </div>
-      <p id="game-status" role="status" class="center-text"></p>
-      <div class="center-actions"><button id="game-reset">Новая партия</button></div>
-
-      <hr>
-
-      <h3>Чат-бот «Созвездия»</h3>
-      <p>Справочная демонстрация с заранее подготовленными ответами, без подключения к ИИ.</p>
-      <label>Созвездие <select id="constellation"><option>Большая Медведица</option><option>Кассиопея</option><option>Орион</option></select></label>
-      <div class="centered-block constellation-frame">
-        <svg id="stars" viewBox="0 0 300 150" role="img" aria-label="Условная схема созвездия"></svg>
-      </div>
-      <p id="star-info" role="status" class="center-text max-constellation-text"></p>
-    </section>
-
-    <div class="pager"><a href="index.html">← Главная</a><a href="task2.html">Следующее задание →</a></div>
-  </main>
-
-  <footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="dark light" name="color-scheme"/>
+<title>Первые шаги в вайб-кодинге — VibePortfolio</title>
+<link href="assets/css/styles.css?v=5.4" rel="stylesheet"/>
+<link href="assets/css/demos.css?v=4.1" rel="stylesheet"/>
+<script defer="" src="assets/js/common.js"></script>
+<script defer="" src="assets/js/materials.js"></script>
+<script defer="" src="assets/js/demos.js?v=4.1"></script>
+<link href="assets/css/futuristic.css?v=1" rel="stylesheet"/><script defer="True" src="assets/js/futuristic.js?v=1"></script></head>
+<body class="futuristic case-page" data-case="1">
+<a class="skip" href="#main">К содержанию</a>
+<header><div aria-hidden="true" class="reading-progress"></div>
+<div class="head"><a class="brand" href="index.html"><span>V</span> VibePortfolio</a><button aria-label="Переключить тему" id="theme" type="button">☀</button></div>
+<nav aria-label="Основная навигация"><a href="index.html">Главная</a><a aria-current="page" href="task1.html">Задание 1</a><a href="task2.html">Задание 2</a><a href="task3.html">Задание 3</a><a href="task4.html">Задание 4</a><a href="task5.html">Задание 5</a></nav>
+</header>
+<main id="main">
+<a class="back" href="index.html">← Все задания</a>
+<div class="hero-shell"><section class="hero taskhero">
+<div class="eyebrow">ЗАДАНИЕ 01 / EXPERIMENTS</div>
+<h1>Первые шаги в вайб-кодинге<span class="accent">.</span></h1>
+<p class="lead">Три программы: обработка изображений, шашки и чат-бот о созвездиях.</p>
+<div class="case-meta"><span class="mono">Обработка изображений · Шашки · Созвездия</span><span class="case-dot">Учебный проект</span></div></section><div aria-hidden="true" class="case-identity"><span class="mono">PROJECT /</span><strong>01</strong><span class="mono">EXPERIMENTS</span></div></div><div aria-label="Разделы проекта" class="case-jumps"><a href="#case-section-1">Отчёт</a><a href="#case-section-2">12 золотых правил вайб-кодинга</a><a href="#case-section-4">Демонстрация</a></div>
+<section class="report" id="case-section-1">
+<h2>Отчёт о выполнении задания</h2>
+<p class="muted">Краткий веб-отчёт по трём оригинальным видеодемонстрациям. Точный стек и модели ИИ в этих записях не подтверждены.</p>
+<details><summary>Цель</summary><p>Получить первый опыт разработки приложений с помощью ИИ и продемонстрировать работающие программы.</p></details>
+<details><summary>Приложение для обработки изображений</summary><p>На записи показано графическое приложение с исходным и изменённым изображением. Демонстрируется наложение шума и сравнение результатов.</p></details>
+<details><summary>Игра «Шашки»</summary><p>Видеозапись демонстрирует игровую доску, расстановку шашек и изменение игрового состояния в ходе партии.</p></details>
+<details><summary>Чат-бот «Созвездия»</summary><p>На записи показано взаимодействие с информационным ботом, который возвращает текстовую информацию и изображения созвездий.</p></details>
+<details><summary>Результат</summary><p>Подготовлены три работоспособные демонстрации. Они были представлены преподавателю в виде видеозаписей.</p></details>
+</section>
+<section class="note" id="case-section-2">
+<h2>12 золотых правил вайб-кодинга</h2>
+<p>Методические принципы, используемые в дальнейших проектах.</p>
+<ol class="rules">
+<li>Начинайте с vibe PMing</li><li>Держите технологический стек простым</li><li>Предоставьте ИИ правила и документацию</li><li>Попросите ИИ сначала не кодировать</li><li>Выбирайте простейший из предложенных вариантов</li><li>Разделяйте задачи на мелкие шаги</li><li>Используйте изображения для контекста</li><li>Тестируйте после каждого изменения</li><li>Не стесняйтесь отменять изменения</li><li>Используйте GitHub для контроля версий</li><li>Используйте голос для взаимодействия с ИИ</li><li>Просите ИИ объяснить код</li>
+</ol>
+</section>
+<section class="note" data-local-only="" hidden="">
+<h2>Оригинальные материалы · локальный просмотр</h2>
+<p>Исходные файлы доступны только при локальном запуске. Они не включаются в публичную версию до проверки конфиденциальности.</p>
+<div class="media-grid media-stack media-narrow">
+<article class="media-card"><h3>Обработка изображений</h3><video aria-label="Обработка изображений" controls="" playsinline="" preload="none"><source src="private/noise.mp4" type="video/mp4"/></video></article>
+<article class="media-card"><h3>Шашки</h3><video aria-label="Шашки" controls="" playsinline="" preload="none"><source src="private/checkers.mp4" type="video/mp4"/></video></article>
+<article class="media-card"><h3>Чат-бот «Созвездия»</h3><video aria-label="Чат-бот «Созвездия»" controls="" playsinline="" preload="none"><source src="private/constellations.mp4" type="video/mp4"/></video></article>
+</div>
+<a class="material-link" download="" href="private/golden-rules.docx">Золотые правила (DOCX) ↓</a>
+</section>
+<section class="note demo" id="case-section-4">
+<h2>Интерактивные демонстрации</h2>
+<h3>Обработка изображений</h3>
+<div data-noise-demo="">
+<div class="demo-controls">
+<label>Изображение <input accept="image/*" data-upload="" type="file"/></label>
+<label>Тип шума <select data-noise=""><option value="gauss">Гауссов</option><option value="salt">Соль и перец</option></select></label>
+<label>Интенсивность <input data-strength="" max="100" min="0" type="range" value="35"/><output data-strength-out="">35%</output></label>
+<button data-apply="">Наложить шум</button>
+<button data-clean="">Сгладить (медиана)</button>
+<button data-reset="">Сбросить</button>
+<button data-save="">Скачать PNG</button>
+</div>
+<div class="demo-grid">
+<figure><canvas data-original="" height="300" width="480"></canvas><figcaption>Оригинал</figcaption></figure>
+<figure><canvas data-result="" height="300" width="480"></canvas><figcaption>Результат</figcaption></figure>
+</div>
+<p class="muted" data-noise-status="" role="status">Учебный пример. Можно загрузить своё изображение; обработка выполняется в браузере.</p>
+</div>
+<hr/>
+<h3>Шашки</h3>
+<p>Локальная партия на двоих: простые шашки, взятие обязательно, дамки ходят на одну клетку (упрощённые правила).</p>
+<div class="centered-block">
+<div aria-label="Шашечная доска" class="board" id="board"></div>
+</div>
+<p class="center-text" id="game-status" role="status"></p>
+<div class="center-actions"><button id="game-reset">Новая партия</button></div>
+<hr/>
+<h3>Чат-бот «Созвездия»</h3>
+<p>Справочная демонстрация с заранее подготовленными ответами, без подключения к ИИ.</p>
+<label>Созвездие <select id="constellation"><option>Большая Медведица</option><option>Кассиопея</option><option>Орион</option></select></label>
+<div class="centered-block constellation-frame">
+<svg aria-label="Условная схема созвездия" id="stars" role="img" viewbox="0 0 300 150"></svg>
+</div>
+<p class="center-text max-constellation-text" id="star-info" role="status"></p>
+</section>
+<div class="pager"><a href="index.html">← Главная</a><a href="task2.html">Следующее задание →</a></div>
+</main>
+<footer>Есипенко Игорь · УрФУ · 2026 <span>Разработано с помощью ИИ</span></footer>
 </body>
 </html>
