@@ -1,0 +1,16 @@
+/* Static document-scrolling holograms. Decorative only. */
+body.lab-home,body.lab-task {position:relative;isolation:isolate;background-attachment:scroll;}
+.holo-background{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;}
+.holo-background::before,.holo-background::after{content:"";position:absolute;top:0;bottom:0;width:clamp(110px,18vw,300px);background-repeat:repeat-y;background-size:100% auto;opacity:.40;filter:drop-shadow(0 0 5px var(--project,#a9b9ff));}
+.holo-background::before{left:0;background-image:var(--holo-left);background-position:left 115px;}
+.holo-background::after{right:0;background-image:var(--holo-right);background-position:right 155px;}
+/* Keep the original sticky navigation and scroll indicator untouched. */
+@media(max-width:1400px){.holo-background::before,.holo-background::after{width:clamp(90px,14vw,200px);opacity:.24;}}
+@media(max-width:800px){.holo-background::before,.holo-background::after{width:90px;opacity:.11;}}
+@media(max-width:480px){.holo-background{display:none;}}
+body.lab-0{--holo-left:url("../media/holo/page-0-left.svg");--holo-right:url("../media/holo/page-0-right.svg");}
+body.lab-1{--holo-left:url("../media/holo/page-1-left.svg");--holo-right:url("../media/holo/page-1-right.svg");}
+body.lab-2{--holo-left:url("../media/holo/page-2-left.svg");--holo-right:url("../media/holo/page-2-right.svg");}
+body.lab-3{--holo-left:url("../media/holo/page-3-left.svg");--holo-right:url("../media/holo/page-3-right.svg");}
+body.lab-4{--holo-left:url("../media/holo/page-4-left.svg");--holo-right:url("../media/holo/page-4-right.svg");}
+body.lab-5{--holo-left:url("../media/holo/page-5-left.svg");--holo-right:url("../media/holo/page-5-right.svg");}

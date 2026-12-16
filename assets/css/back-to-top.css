@@ -1,0 +1,26 @@
+/* Document navigation; independent of the holographic background. */
+#back-to-top {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 1px solid var(--project, var(--accent));
+  border-radius: 15px;
+  color: var(--project, var(--accent));
+  background: #141d2df5;
+  box-shadow: 0 6px 24px #0006;
+  cursor: pointer;
+  transition: opacity .18s, transform .18s, background .18s;
+}
+#back-to-top svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#back-to-top[hidden] { display: none !important; }
+#back-to-top:hover { background: #25334b; transform: translateY(-3px); }
+#back-to-top:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media (max-width: 600px) { #back-to-top { width: 46px; height: 46px; right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); } }
+@media (prefers-reduced-motion: reduce) { #back-to-top { transition: none; } }
+@media print { #back-to-top { display: none !important; } }
